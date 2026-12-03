@@ -98,19 +98,14 @@ An 11-node LangGraph runtime with authorization and human confirmation built int
 
 ## 🔥 Toolbelt
 
-**Agents & evaluation** &nbsp; `LangGraph` `MCP` `Claude` `Gemini` `Hybrid RAG` `Tool calling`<br/>
-**Machine learning** &nbsp; `LightGBM` `PyTorch` `scikit-learn` `SHAP` `OpenCV`<br/>
-**Live systems** &nbsp; `DeepStream` `YOLO` `Kafka` `FastAPI` `TimescaleDB` `Redis`<br/>
-**Products & cloud** &nbsp; `React` `TypeScript` `Three.js` `Docker` `Kubernetes` `GCP`
+<img src="assets/toolbelt-v2.svg" alt="Animated toolbelt: LangGraph, MCP, Gemini, Claude, PyTorch, LightGBM, YOLO, DeepStream, Python, FastAPI, Kafka, React, Docker and GCP." width="100%" />
 
-## 📈 GitHub activity
+## ✉️ Let's build something reliable
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Ravikiranreddybada&amp;bg_color=ffffff&amp;color=566171&amp;line=15914c&amp;point=15914c&amp;area=true&amp;area_color=39b95e&amp;hide_border=true&amp;hide_title=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ravikiranreddybada&amp;bg_color=0b1515&amp;color=9db7ae&amp;line=49ca7f&amp;point=65b4ff&amp;area=true&amp;area_color=287e54&amp;hide_border=true&amp;hide_title=true" alt="GitHub contribution activity" width="100%" />
-</picture>
 
-**If your AI system needs to be reliable under real conditions, [let's talk](mailto:badaravikiranreddy@gmail.com).**
+**If your AI system needs to hold up under real conditions, [let's talk](mailto:badaravikiranreddybada@gmail.com).**
+
+[Portfolio](https://ravikiranreddy.online) · [LinkedIn](https://linkedin.com/in/badaravikiranreddy) · [Repositories](https://github.com/Ravikiranreddybada?tab=repositories)
 
 </div>
