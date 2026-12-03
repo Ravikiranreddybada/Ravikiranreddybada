@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Bada Ravi Kiran Reddy: production AI engineer working across Bengaluru and Sydney; A$72,072 per year in energy savings identified" width="100%" />
+<img src="assets/hero.svg" alt="Bada Ravi Kiran Reddy: production AI engineer building evidence-grounded systems" width="100%" />
 
 <br/>
 
@@ -19,7 +19,7 @@ I build AI systems an operator can question: live vision pipelines, grounded ass
 <table>
 <tr>
 <td align="center" width="25%"><h2>113</h2><b>camera streams</b><br/><sub>Bengaluru airport analytics</sub></td>
-<td align="center" width="25%"><h2>A$72,072</h2><b>annual savings identified</b><br/><sub>Sydney Airport T1 BMS audit</sub></td>
+<td align="center" width="25%"><h2>8</h2><b>production subnets</b><br/><sub>camera replay environment</sub></td>
 <td align="center" width="25%"><h2>36 / 36</h2><b>copilot eval cases</b><br/><sub>Kairos correctness &amp; grounding gate</sub></td>
 <td align="center" width="25%"><h2>123</h2><b>system tests</b><br/><sub>Sahay across data and MCP services</sub></td>
 </tr>
@@ -27,7 +27,7 @@ I build AI systems an operator can question: live vision pipelines, grounded ass
 
 > **The work behind the numbers:** trace every claim to data, replay real failure conditions, and keep a human in control of consequential actions.
 
-## ✈️ From Bengaluru to Sydney
+## ✈️ Production engineering
 
 <table>
 <tr>
@@ -45,20 +45,16 @@ A deterministic replay environment mirrors the cameras across **8 subnets** and 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ Sydney Airport T1
-**Chiller plant digital twin and grounded AI assistant**
+### 🔍 Evidence-grounded AI
+**Assistants that can show their work**
 
-An **8-month audit** of 15-minute BMS telemetry produced **6 Energy Conservation Measures** identifying **A$72,072 in potential annual energy savings**.
+I build agent systems with server-side tools, verified data, measured evaluations and clear operator controls. Answers carry evidence, forecasts carry uncertainty, and write actions require confirmation.
 
-The production twin pairs an evidence-grounded Plant Assistant and Gemini Live voice with a React Three Fiber plant model on Google Cloud.
-
-`BigQuery` `Gemini` `React Three Fiber` `Cloud Run`
+`LangGraph` `MCP` `Gemini` `FastAPI` `React`
 
 </td>
 </tr>
 </table>
-
-<sub>Financial impact is an identified annual savings opportunity from the audit, not a claim of realized savings.</sub>
 
 ## 🧪 Systems with receipts
 
