@@ -14,7 +14,6 @@ I do not treat an LLM response as an answer just because it sounds correct. My s
 <table>
   <tr>
     <td><b>113</b><br/><sub>camera streams in the BIAL analytics pipeline</sub></td>
-    <td><b>A$72,072/yr</b><br/><sub>identified Sydney T1 energy savings</sub></td>
     <td><b>36 / 36</b><br/><sub>Kairos copilot eval gate</sub></td>
     <td><b>123</b><br/><sub>Sahay integration and system tests</sub></td>
   </tr>
