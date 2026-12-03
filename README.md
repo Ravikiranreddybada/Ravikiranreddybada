@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/hero-v3.svg" alt="Bada Ravi Kiran Reddy — AI and agentic ML engineer. Animated workflow signal." width="100%" />
+<img src="assets/hero-v4.svg" alt="Bada Ravi Kiran Reddy — AI and agentic ML engineer. Animated agent workflow diagram." width="100%" />
 
 <br/>
 
-<img src="assets/status-v3.svg" alt="Agentic AI, machine learning workflows, grounded systems and evaluation." width="100%" />
+<img src="assets/status-v4.svg" alt="Agentic AI, machine learning workflows, grounded systems and evaluation." width="100%" />
 
 <br/>
 
