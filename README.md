@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/hero-v2.svg" alt="Bada Ravi Kiran Reddy — production AI engineer. Animated data waveform." width="100%" />
+<img src="assets/hero-v3.svg" alt="Bada Ravi Kiran Reddy — AI and agentic ML engineer. Animated workflow signal." width="100%" />
 
 <br/>
 
-<img src="assets/status-v2.svg" alt="Open to AI/ML roles; real-time vision, grounded agents, forecasting and digital twins." width="100%" />
+<img src="assets/status-v3.svg" alt="Agentic AI, machine learning workflows, grounded systems and evaluation." width="100%" />
 
 <br/>
 
@@ -13,47 +13,40 @@
 [![Portfolio](https://img.shields.io/badge/◆-PORTFOLIO-111827?style=for-the-badge&labelColor=111827)](https://ravikiranreddy.online)
 [![GitHub](https://img.shields.io/badge/⌘-REPOSITORIES-7f51c7?style=for-the-badge&labelColor=21172d)](https://github.com/Ravikiranreddybada?tab=repositories)
 
-### Production AI, from inputs to decisions
+### Agentic AI and ML workflows, built for real decisions
 
 **AI/ML Engineering Intern at BLP Industry.AI** · B.Tech CSE (AI & ML), NIIT University
 
-I build the model, event pipeline, APIs, evaluation gate and operator-facing experience around a decision. Every result should have evidence behind it.
+I design agentic workflows that combine models, tools, retrieval, evaluation and human review. I also build ML pipelines that turn forecasts into decisions with measurable uncertainty.
 
 </div>
 
 <br/>
 
-<img src="assets/impact-v2.svg" alt="Production proof: 113 camera streams, three silent defects caught before deployment, eight subnets mirrored." width="100%" />
+<img src="assets/impact-v3.svg" alt="Agentic AI proof: 22 tools across five MCP servers, 36 copilot evaluation cases and 123 system tests." width="100%" />
 
-## 💼 Why work with me
+## 💼 What I build
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<h3>📹 I ship live vision</h3>
-<p>Built the pipeline from <b>113 RTSP cameras</b> through NVIDIA DeepStream, YOLO tracking and Kafka into TimescaleDB for airport occupancy and wait-time analytics.</p>
+<h3>🧠 Agentic workflows</h3>
+<p>Build LangGraph systems with typed tools, durable state, retrieval, guarded execution and human confirmation where actions matter.</p>
 </td>
 <td width="33%" valign="top">
-<h3>🛠️ I test reality</h3>
-<p>Mirrored production camera addresses across <b>8 subnets</b> in a deterministic replay environment. It caught <b>3 silent defects</b> before deployment.</p>
+<h3>📊 ML decision pipelines</h3>
+<p>Connect forecasting, uncertainty, anomaly detection and inventory policy. Kairos compares models on identical folds and tracks every number back to a run and data fingerprint.</p>
 </td>
 <td width="33%" valign="top">
-<h3>🧠 I ground the answer</h3>
-<p>Build agents with typed tools, evaluated outputs, guarded data access and human confirmation for consequential write actions.</p>
+<h3>🧪 Evaluation first</h3>
+<p>Use golden cases, held-out sets, security gates and counterfactual checks to measure what an agent actually does before shipping it.</p>
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-**Looking for:** AI/ML Engineer · Applied AI Engineer · Backend Engineer · Forward Deployed Engineer<br/>
-**Based in:** India · [Get in touch](mailto:badaravikiranreddy@gmail.com)
-
-</div>
-
 <br/>
 
-<img src="assets/method-v2.svg" alt="Animated cards showing the process: observe the real system, trace the evidence, ship controlled decisions." width="100%" />
+<img src="assets/method-v3.svg" alt="Animated cards showing the process: observe the real system, trace the evidence, ship controlled decisions." width="100%" />
 
 ## 🚀 Selected systems
 
@@ -98,7 +91,7 @@ An 11-node LangGraph runtime with authorization and human confirmation built int
 
 ## 🔥 Toolbelt
 
-<img src="assets/toolbelt-v2.svg" alt="Animated toolbelt: LangGraph, MCP, Gemini, Claude, PyTorch, LightGBM, YOLO, DeepStream, Python, FastAPI, Kafka, React, Docker and GCP." width="100%" />
+<img src="assets/toolbelt-v3.svg" alt="Animated toolbelt: LangGraph, MCP, Gemini, Claude, PyTorch, LightGBM, MLflow, SHAP, Python, FastAPI, Kafka, React, Docker and GCP." width="100%" />
 
 ## ✉️ Let's build something reliable
 
