@@ -1,93 +1,94 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Bada Ravi Kiran Reddy: production AI engineer building evidence-grounded systems" width="100%" />
+<img src="assets/hero-v2.svg" alt="Bada Ravi Kiran Reddy — production AI engineer. Animated data waveform." width="100%" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Explore_the_work-36b957?style=for-the-badge&labelColor=10221a)](https://ravikiranreddy.online)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-4b9cff?style=for-the-badge&labelColor=10243a)](https://linkedin.com/in/badaravikiranreddy)
-[![Email](https://img.shields.io/badge/EMAIL-Let's_talk-b685ff?style=for-the-badge&labelColor=21162d)](mailto:badaravikiranreddy@gmail.com)
+<img src="assets/status-v2.svg" alt="Open to AI/ML roles; real-time vision, grounded agents, forecasting and digital twins." width="100%" />
 
-**AI/ML Engineering Intern @ BLP Industry.AI** · B.Tech CSE (AI & ML) @ NIIT University
+<br/>
 
-I build AI systems an operator can question: live vision pipelines, grounded assistants, probabilistic forecasts, and digital twins.
+[![Email](https://img.shields.io/badge/✉_LET'S_TALK-EMAIL-38b957?style=for-the-badge&labelColor=101b14)](mailto:badaravikiranreddy@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/IN-LINKEDIN-2679ce?style=for-the-badge&labelColor=102039)](https://linkedin.com/in/badaravikiranreddy)
+[![Portfolio](https://img.shields.io/badge/◆-PORTFOLIO-111827?style=for-the-badge&labelColor=111827)](https://ravikiranreddy.online)
+[![GitHub](https://img.shields.io/badge/⌘-REPOSITORIES-7f51c7?style=for-the-badge&labelColor=21172d)](https://github.com/Ravikiranreddybada?tab=repositories)
+
+### Production AI, from inputs to decisions
+
+**AI/ML Engineering Intern at BLP Industry.AI** · B.Tech CSE (AI & ML), NIIT University
+
+I build the model, event pipeline, APIs, evaluation gate and operator-facing experience around a decision. Every result should have evidence behind it.
 
 </div>
 
 <br/>
 
-<table>
-<tr>
-<td align="center" width="25%"><h2>113</h2><b>camera streams</b><br/><sub>Bengaluru airport analytics</sub></td>
-<td align="center" width="25%"><h2>8</h2><b>production subnets</b><br/><sub>camera replay environment</sub></td>
-<td align="center" width="25%"><h2>36 / 36</h2><b>copilot eval cases</b><br/><sub>Kairos correctness &amp; grounding gate</sub></td>
-<td align="center" width="25%"><h2>123</h2><b>system tests</b><br/><sub>Sahay across data and MCP services</sub></td>
-</tr>
-</table>
+<img src="assets/impact-v2.svg" alt="Production proof: 113 camera streams, three silent defects caught before deployment, eight subnets mirrored." width="100%" />
 
-> **The work behind the numbers:** trace every claim to data, replay real failure conditions, and keep a human in control of consequential actions.
-
-## ✈️ Production engineering
+## 💼 Why work with me
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 📹 Bengaluru International Airport
-**Real-time terminal video analytics**
-
-113 RTSP streams flow through NVIDIA DeepStream, YOLO tracking and Kafka to TimescaleDB. FastAPI and WebSockets bring occupancy, wait-time and overcrowding signals to operators.
-
-A deterministic replay environment mirrors the cameras across **8 subnets** and caught **3 silent defects** before deployment.
-
-`DeepStream` `YOLO` `Kafka` `FastAPI` `TimescaleDB`
-
+<td width="33%" valign="top">
+<h3>📹 I ship live vision</h3>
+<p>Built the pipeline from <b>113 RTSP cameras</b> through NVIDIA DeepStream, YOLO tracking and Kafka into TimescaleDB for airport occupancy and wait-time analytics.</p>
 </td>
-<td width="50%" valign="top">
-
-### 🔍 Evidence-grounded AI
-**Assistants that can show their work**
-
-I build agent systems with server-side tools, verified data, measured evaluations and clear operator controls. Answers carry evidence, forecasts carry uncertainty, and write actions require confirmation.
-
-`LangGraph` `MCP` `Gemini` `FastAPI` `React`
-
+<td width="33%" valign="top">
+<h3>🛠️ I test reality</h3>
+<p>Mirrored production camera addresses across <b>8 subnets</b> in a deterministic replay environment. It caught <b>3 silent defects</b> before deployment.</p>
+</td>
+<td width="33%" valign="top">
+<h3>🧠 I ground the answer</h3>
+<p>Build agents with typed tools, evaluated outputs, guarded data access and human confirmation for consequential write actions.</p>
 </td>
 </tr>
 </table>
 
-## 🧪 Systems with receipts
+<div align="center">
+
+**Looking for:** AI/ML Engineer · Applied AI Engineer · Backend Engineer · Forward Deployed Engineer<br/>
+**Based in:** India · [Get in touch](mailto:badaravikiranreddy@gmail.com)
+
+</div>
+
+<br/>
+
+<img src="assets/method-v2.svg" alt="Animated cards showing the process: observe the real system, trace the evidence, ship controlled decisions." width="100%" />
+
+## 🚀 Selected systems
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [Kairos](https://github.com/Ravikiranreddybada/kairos)
+### [Kairos ↗](https://github.com/Ravikiranreddybada/kairos)
 **Supply-chain decision intelligence**
 
-Forecast demand, quantify uncertainty, stress-test inventory policy, and ask a copilot that can show its evidence.
+Forecasts become inventory policy, stress-tested scenarios and grounded answers for planners.
 
-- **0.324 WAPE** for champion LightGBM; **82.8% coverage** on 80% conformal intervals
-- **13 typed tools**, hybrid RAG and guarded text-to-SQL
-- **36-case** correctness, grounding and security eval gate
+- **0.324 WAPE** for champion LightGBM
+- **82.8% coverage** on 80% conformal intervals
+- **13 typed tools** with hybrid RAG and guarded text-to-SQL
+- **36-case** copilot evaluation gate
 
-[**Live demo ↗**](https://kairos-web-mu.vercel.app) · [**Source ↗**](https://github.com/Ravikiranreddybada/kairos)
+[**Live demo**](https://kairos-web-mu.vercel.app) · [**Source**](https://github.com/Ravikiranreddybada/kairos)
 
-<sub>Forecast results use a reproducible synthetic benchmark.</sub>
+<sub>Forecast metrics use a reproducible synthetic benchmark.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### [Sahay](https://github.com/Ravikiranreddybada/sahay)
+### [Sahay ↗](https://github.com/Ravikiranreddybada/sahay)
 **Grounded healthcare assistant**
 
-An 11-node LangGraph runtime coordinates care workflows while enforcing authorization and confirmation in code.
+An 11-node LangGraph runtime with authorization and human confirmation built into the workflow.
 
-- **22 tools** across 5 authenticated MCP servers
-- Deterministic emergency triage in English, Hinglish and Devanagari
-- **141** counterfactual runs and **123** tests
+- **22 tools** across **5 authenticated MCP servers**
+- Deterministic multilingual emergency triage
+- **141** counterfactual evaluation runs
+- **123** integration and system tests
 
-[**Live demo ↗**](https://sahay-web-nu.vercel.app) · [**Source ↗**](https://github.com/Ravikiranreddybada/sahay)
+[**Live demo**](https://sahay-web-nu.vercel.app) · [**Source**](https://github.com/Ravikiranreddybada/sahay)
 
 <sub>Designed for 1 lakh daily users; scale is an architecture target.</sub>
 
@@ -95,23 +96,21 @@ An 11-node LangGraph runtime coordinates care workflows while enforcing authoriz
 </tr>
 </table>
 
-## 🛠️ What I work with
+## 🔥 Toolbelt
 
-| Area | Tools |
-|:--|:--|
-| **Agents & evaluation** | LangGraph, MCP, Claude, Gemini, hybrid RAG, tool calling |
-| **ML & vision** | LightGBM, PyTorch, scikit-learn, SHAP, DeepStream, YOLO |
-| **Data & backend** | Python, FastAPI, Kafka, PostgreSQL, TimescaleDB, Redis |
-| **Interfaces & cloud** | React, TypeScript, Three.js, Docker, Kubernetes, GCP |
+**Agents & evaluation** &nbsp; `LangGraph` `MCP` `Claude` `Gemini` `Hybrid RAG` `Tool calling`<br/>
+**Machine learning** &nbsp; `LightGBM` `PyTorch` `scikit-learn` `SHAP` `OpenCV`<br/>
+**Live systems** &nbsp; `DeepStream` `YOLO` `Kafka` `FastAPI` `TimescaleDB` `Redis`<br/>
+**Products & cloud** &nbsp; `React` `TypeScript` `Three.js` `Docker` `Kubernetes` `GCP`
 
 ## 📈 GitHub activity
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Ravikiranreddybada&amp;bg_color=ffffff&amp;color=566171&amp;line=15914c&amp;point=15914c&amp;area=true&amp;area_color=39b95e&amp;hide_border=true&amp;hide_title=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ravikiranreddybada&amp;bg_color=0b1515&amp;color=9db7ae&amp;line=49ca7f&amp;point=65b4ff&amp;area=true&amp;area_color=287e54&amp;hide_border=true&amp;hide_title=true" alt="Ravi Kiran Reddy's GitHub contribution activity" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ravikiranreddybada&amp;bg_color=0b1515&amp;color=9db7ae&amp;line=49ca7f&amp;point=65b4ff&amp;area=true&amp;area_color=287e54&amp;hide_border=true&amp;hide_title=true" alt="GitHub contribution activity" width="100%" />
 </picture>
 
-**Building something that needs reliable AI?** [Let's talk.](mailto:badaravikiranreddy@gmail.com)
+**If your AI system needs to be reliable under real conditions, [let's talk](mailto:badaravikiranreddy@gmail.com).**
 
 </div>
