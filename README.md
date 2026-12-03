@@ -46,7 +46,9 @@ I design agentic workflows that combine models, tools, retrieval, evaluation and
 
 <br/>
 
-<img src="assets/method-v3.svg" alt="Animated cards showing the process: observe the real system, trace the evidence, ship controlled decisions." width="100%" />
+## 🤖 How my agentic workflow works
+
+<img src="assets/architecture-v1.svg" alt="Agent workflow: user request enters LangGraph, retrieves evidence, invokes typed tools, verifies the answer, and requests human approval before writes." width="100%" />
 
 ## 🚀 Selected systems
 
@@ -91,7 +93,15 @@ An 11-node LangGraph runtime with authorization and human confirmation built int
 
 ## 🔥 Toolbelt
 
-<img src="assets/toolbelt-v3.svg" alt="Animated toolbelt: LangGraph, MCP, Gemini, Claude, PyTorch, LightGBM, MLflow, SHAP, Python, FastAPI, Kafka, React, Docker and GCP." width="100%" />
+<img src="assets/toolbelt-v4.svg" alt="Animated toolbelt: LangGraph, MCP, Gemini, Claude, PyTorch, LightGBM, MLflow, SHAP, Python, FastAPI, Kafka, React, Docker and GCP." width="100%" />
+
+## ⚡ GitHub activity
+
+<a href="https://github.com/Ravikiranreddybada?tab=overview">
+  <img src="https://ghchart.rshah.org/40c463/Ravikiranreddybada" alt="Ravi Kiran Reddy's GitHub contribution graph, updated from public activity" width="100%" />
+</a>
+
+<sub>Live contribution history from public GitHub activity. [Open the interactive GitHub graph ↗](https://github.com/Ravikiranreddybada?tab=overview)</sub>
 
 ## ✉️ Let's build something reliable
 
