@@ -112,3 +112,12 @@ An 11-node LangGraph runtime with authorization and human confirmation built int
 [Portfolio](https://ravikiranreddy.online) · [LinkedIn](https://linkedin.com/in/badaravikiranreddy) · [Repositories](https://github.com/Ravikiranreddybada?tab=repositories)
 
 </div>
+
+<!-- CONTRIBUTION-SNAKE:START -->
+## GitHub contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ravikiranreddybada/ravikiranreddybada-portfolio/output/snake-dark.svg">
+  <img alt="Animated snake eating Ravi Kiran Reddy's GitHub contributions over the past year" src="https://raw.githubusercontent.com/Ravikiranreddybada/ravikiranreddybada-portfolio/output/snake.svg">
+</picture>
+<!-- CONTRIBUTION-SNAKE:END -->
