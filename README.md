@@ -13,7 +13,7 @@
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/h-production-narrow-v5-dark.svg"><source media="(max-width: 600px)" srcset="assets/h-production-narrow-v5-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/h-production-v5-dark.svg"><img alt="Production work" src="assets/h-production-v5-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/bial-v5-dark.svg"><img alt="Bengaluru International Airport: Real-time terminal analytics. Camera video becomes live occupancy, queue and wait-time data for terminal operations. 113 airport cameras, 302 regions, 25 zones, 3 defects caught." src="assets/bial-v5-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/airtel-v5-dark.svg"><img alt="Airtel: Fleet and driver monitoring. Camera and GPS data become scoped vehicle views, trip replay and one clear alert per violation. 350 labeled eval photos, 6 test-bench use cases, 4 manager scopes." src="assets/airtel-v5-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/airtel-v5-dark.svg"><img alt="Airtel: Fleet and driver monitoring. Camera and GPS data become scoped vehicle views, trip replay and one clear alert per violation. 350 labeled eval photos, 6 tested use cases, 4 manager scopes." src="assets/airtel-v5-light.svg"></picture>
 
 </div>
 
