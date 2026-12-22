@@ -17,13 +17,25 @@
 
 **AI/ML Engineering Intern at BLP Industry.AI** · B.Tech CSE (AI & ML), NIIT University
 
-I design agentic workflows that combine models, tools, retrieval, evaluation and human review. I also build ML pipelines that turn forecasts into decisions with measurable uncertainty.
+I build fleet monitoring and airport analytics systems that connect AI inference to operational decisions. My work spans camera and GPS ingest, APIs, evaluation, deployment and the interfaces operators use.
 
 </div>
 
 <br/>
 
 <img src="assets/impact-v3.svg" alt="Agentic AI proof: 22 tools across five MCP servers, 36 copilot evaluation cases and 123 system tests." width="100%" />
+
+## Production work
+
+### Airtel fleet monitoring
+
+Designed and built a fleet platform end to end, connecting camera and GPS ingest to role-scoped vehicle views, trip replay and operational alerts. A FastAPI driver monitoring service samples camera frames for structured Gemini vision verdicts; a PostgreSQL-backed episode engine applies confidence, speed and rearm rules before firing an alert. I prepared **350 labeled photos across six use cases** for human-reviewed vision evaluation and integrated the camera server, driver monitoring service and trust.ai app on an Airtel VM with Docker.
+
+`FastAPI` `Gemini API` `PostgreSQL` `MediaMTX` `Next.js` `Docker`
+
+### Bengaluru International Airport
+
+Engineered a video analytics pipeline for **113 cameras**, connecting DeepStream inference and Kafka events to TimescaleDB and FastAPI. A camera replay rig caught **3 silent defects** before deployment.
 
 ## 💼 What I build
 
